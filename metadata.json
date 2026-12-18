@@ -1,0 +1,6 @@
+{
+  "name": "Ableton Live Web",
+  "description": "A fully featured digital audio workstation in your browser inspired by Ableton Live, featuring Session View clip launching, Arrangement View multitrack timeline, real-time synthesizers, drum racks, audio effects, mixer, and piano roll sequencer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
